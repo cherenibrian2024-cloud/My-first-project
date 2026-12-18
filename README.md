@@ -1,4 +1,4 @@
-# Njere Khata-Smart Ledger
+# Njere Khata-Smart Ledger(Version 2)
 A Simple Python app for Zimbabwean Traders to calculate profit.
 
 ## What it does
